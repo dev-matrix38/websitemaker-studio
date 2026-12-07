@@ -1789,11 +1789,15 @@ body.home-page .site-header .btn-outline-light {
 .device-screen {
   border-radius: 6px;
   padding: 14px;
-  min-height: 138px;
+  min-height: 150px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   color: #ffffff;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
 }
 
 .device-phone {
@@ -1810,21 +1814,44 @@ body.home-page .site-header .btn-outline-light {
 
 .phone-screen {
   border-radius: 10px;
-  min-height: 112px;
+  min-height: 120px;
   padding: 10px 8px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   color: #ffffff;
   font-size: 9px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
 }
 
-.theme-dine { background: linear-gradient(135deg, #0f172a, #1e293b); }
-.theme-rajwada { background: linear-gradient(135deg, #4c1d24, #7f1d1d); }
-.theme-hostel { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
-.theme-travel { background: linear-gradient(135deg, #065f46, #059669); }
-.theme-health { background: linear-gradient(135deg, #0f766e, #0d9488); }
-.theme-advisory { background: linear-gradient(135deg, #18181b, #3f3f46); }
+.theme-dine {
+  background-image: linear-gradient(180deg, rgba(6, 11, 22, 0.28) 0%, rgba(6, 11, 22, 0.86) 100%),
+    url("https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=720&q=74&fm=webp");
+}
+.theme-rajwada {
+  background-image: linear-gradient(180deg, rgba(41, 15, 18, 0.24) 0%, rgba(41, 15, 18, 0.86) 100%),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=720&q=74&fm=webp");
+}
+.theme-hostel {
+  background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.22) 0%, rgba(15, 23, 42, 0.86) 100%),
+    url("../img/demos/shree-ram-intro.webp");
+}
+.theme-travel {
+  background-image: linear-gradient(180deg, rgba(6, 36, 26, 0.22) 0%, rgba(6, 36, 26, 0.86) 100%),
+    url("../img/demos/kainchi-dham.jpg");
+}
+.theme-health {
+  background-image: linear-gradient(180deg, rgba(8, 38, 36, 0.22) 0%, rgba(8, 38, 36, 0.86) 100%),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=720&q=74&fm=webp");
+}
+.theme-advisory {
+  background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.22) 0%, rgba(15, 23, 42, 0.86) 100%),
+    url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=720&q=74&fm=webp");
+}
 
 .screen-pill {
   align-self: flex-start;
@@ -1834,7 +1861,9 @@ body.home-page .site-header .btn-outline-light {
   letter-spacing: 0.05em;
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(15, 23, 42, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(6px);
 }
 
 .screen-name {
@@ -1842,6 +1871,7 @@ body.home-page .site-header .btn-outline-light {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.2;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
 }
 
 .screen-sub {
