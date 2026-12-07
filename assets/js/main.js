@@ -6,7 +6,7 @@
 const BRAND_CONFIG = {
   name: "WebsiteMaker Studio",
   tagline: "Pan-India Web Agency",
-  domainText: "yourbrand.co.in",
+  domainText: "websitemaker.co.in",
   founder: "Sachin Kumar",
   whatsappNumber: "919570151834",
   phoneDisplay: "+91 9570151834",
