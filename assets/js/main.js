@@ -435,7 +435,7 @@ const BRAND_CONFIG = {
         headlineHighlight: "Doctor Token Online",
         headlineHighlightColor: "#0d9488",
         subTag: "SMART CLINIC QUEUE • ZERO WAITING CROWD • MOBILE FIRST",
-        photo: "assets/img/demos/manya-hero.webp",
+        photo: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=720&q=74&fm=webp",
         desc: "Smart clinic token & OPD scheduling portal allowing patients to check live doctor timings and reserve their consultation token before leaving home.",
         checks: [
           "10-Second Patient Token Reservation",
@@ -518,13 +518,13 @@ const BRAND_CONFIG = {
             </span>
             <span style="font-size:11px;">📞 ☰</span>
           </div>
-          <div class="m-body" style="padding-bottom:34px;">
+          <div class="m-body">
             <div>
-              <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:800;line-height:1.15;margin-bottom:6px;">
+              <div class="m-headline">
                 ${s.headlinePrefix}<span style="color:${s.headlineHighlightColor};">${s.headlineHighlight}</span>
               </div>
               <img class="m-photo" src="${s.photo}" alt="${s.brand} mobile" />
-              <div style="font-size:9.5px;line-height:1.4;opacity:0.85;text-align:left;margin-bottom:8px;">
+              <div class="m-checks">
                 ${s.checks.slice(0, 2).map((c) => `✓ ${c}`).join("<br/>")}
               </div>
             </div>
@@ -592,6 +592,12 @@ const BRAND_CONFIG = {
 
     showcaseRoot.addEventListener("mouseenter", () => clearInterval(timer));
     showcaseRoot.addEventListener("mouseleave", startAuto);
+
+    // Preload all showcase slide images so slide transitions never flash blank
+    slides.forEach((s) => {
+      const preloadImg = new Image();
+      preloadImg.src = s.photo;
+    });
 
     renderSlide(0);
     startAuto();

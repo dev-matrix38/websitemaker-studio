@@ -1425,6 +1425,7 @@ body.home-page .site-header .btn-outline-light {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 14px;
+  background: rgba(148, 163, 184, 0.18);
   box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
 }
 
@@ -1458,6 +1459,23 @@ body.home-page .site-header .btn-outline-light {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: 10px;
+  background: rgba(148, 163, 184, 0.18);
+  margin-bottom: 8px;
+}
+
+.m-headline {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.m-checks {
+  font-size: 9.5px;
+  line-height: 1.4;
+  opacity: 0.85;
+  text-align: left;
   margin-bottom: 8px;
 }
 
@@ -1495,7 +1513,7 @@ body.home-page .site-header .btn-outline-light {
 
 .m-body {
   flex: 1;
-  padding: 14px 12px;
+  padding: 14px 12px 34px;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -1583,22 +1601,180 @@ body.home-page .site-header .btn-outline-light {
 
 @media (max-width: 920px) {
   .showcase-stage {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    display: block;
+    position: relative;
+    background: linear-gradient(145deg, #f5f3ff, #ede9fe);
+    border: 1px solid #e9d5ff;
+    border-radius: 20px;
+    padding: 16px 14% 20px 14px;
   }
 
-  .showcase-phone {
-    max-width: 280px;
-    margin: 0 auto;
+  .showcase-tablet {
     width: 100%;
+    border-radius: 16px;
+    padding: 8px 8px 12px;
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.22), 0 0 0 1.5px #334155 inset;
+  }
+
+  .showcase-tablet::after {
+    width: 76px;
+    height: 3px;
+    margin: 7px auto -7px;
+  }
+
+  .tablet-viewport {
+    border-radius: 9px;
+    min-height: 205px;
+  }
+
+  .mini-nav {
+    padding: 6px 10px;
+    font-size: 8.5px;
+  }
+
+  .mini-brand {
+    font-size: 10px;
+    gap: 5px;
   }
 
   .mini-nav-links {
     display: none;
   }
 
-  .mini-hero {
-    grid-template-columns: 1fr;
+  .mini-nav-cta {
+    padding: 3px 8px;
+    font-size: 7.5px;
+  }
+
+  .real-site-head {
+    padding: 8px 10px 5px;
+  }
+
+  .real-site-head h4 {
+    font-size: 13.5px;
+    margin-bottom: 2px;
+  }
+
+  .real-site-sub {
+    font-size: 6px;
+    letter-spacing: 0.08em;
+  }
+
+  .real-site-split {
+    padding: 4px 10px 12px;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 10px;
+  }
+
+  .real-site-photo {
+    border-radius: 9px;
+  }
+
+  .real-site-copy p {
+    font-size: 7.5px;
+    line-height: 1.35;
+    margin-bottom: 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .real-site-checks {
+    margin-bottom: 6px;
+  }
+
+  .real-site-checks li {
+    font-size: 7px;
+    margin-bottom: 2px;
+    gap: 3px;
+  }
+
+  .real-site-checks li:nth-child(n + 3) {
+    display: none;
+  }
+
+  .mini-btn {
+    padding: 4px 8px;
+    font-size: 7.5px;
+  }
+
+  .mini-btn-row .mini-btn:nth-child(2) {
+    display: none;
+  }
+
+  /* Overlapping iPhone on bottom-right (matches Dual-Device portfolio look on mobile too) */
+  .showcase-phone {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    width: 31%;
+    min-width: 100px;
+    max-width: 165px;
+    margin: 0;
+    border-radius: 18px;
+    padding: 5px;
+    z-index: 4;
+    box-shadow: 0 18px 34px rgba(15, 23, 42, 0.34), 0 0 0 1.5px rgba(255, 255, 255, 0.24) inset;
+  }
+
+  .phone-notch {
+    width: 36px;
+    height: 6px;
+    margin: 0 auto 3px;
+  }
+
+  .phone-viewport {
+    border-radius: 13px;
+    min-height: 164px;
+  }
+
+  .m-top {
+    padding: 5px 7px;
+    font-size: 7.5px;
+  }
+
+  .m-body {
+    padding: 7px 7px 18px;
+  }
+
+  .m-headline {
+    font-size: 8.5px;
+    margin-bottom: 4px;
+  }
+
+  .m-photo {
+    border-radius: 6px;
+    margin-bottom: 4px;
+  }
+
+  .m-checks {
+    font-size: 6.5px;
+    line-height: 1.25;
+    margin-bottom: 5px;
+  }
+
+  .m-cta {
+    padding: 4px 6px;
+    font-size: 7px;
+    margin-bottom: 3px;
+  }
+
+  .m-cta-outline {
+    padding: 3px 6px;
+    font-size: 6.5px;
+  }
+
+  .m-wa-badge {
+    right: 5px;
+    bottom: 5px;
+    font-size: 6px;
+    padding: 2px 5px;
+  }
+
+  .showcase-footer-bar {
+    padding: 12px 14px;
+    margin-top: 14px;
   }
 }
 
@@ -2252,6 +2428,25 @@ body.home-page .site-header .btn-outline-light {
   .calc-options,
   .minimal-form-grid {
     grid-template-columns: 1fr;
+  }
+
+  #portfolio .grid-3 {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  #portfolio .grid-3::-webkit-scrollbar {
+    display: none;
+  }
+
+  #portfolio .mockup-card {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
   }
 
   .wa-float span {
