@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="creamCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EC" />
+      <stop offset="100%" stop-color="#F2EBD9" />
+    </linearGradient>
+  </defs>
+  <!-- Warm luxury cream squircle -->
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#creamCard)" />
+  <rect x="2.25" y="2.25" width="59.5" height="59.5" rx="14.25" fill="none" stroke="#DDD1BA" stroke-width="1.5" />
+
+  <!-- Minimal browser window with warm champagne title bar -->
+  <rect x="10" y="14" width="44" height="36" rx="6" fill="#FAF6EC" />
+  <path d="M10 20 C10 16.7 12.7 14 16 14 H48 C51.3 14 54 16.7 54 20 V22 H10 Z" fill="#EAE0CA" />
+  <line x1="10" y1="22" x2="54" y2="22" stroke="#071124" stroke-width="2.4" />
+  <rect x="10" y="14" width="44" height="36" rx="6" fill="none" stroke="#071124" stroke-width="2.8" />
+
+  <!-- Three minimal window dots -->
+  <circle cx="41.5" cy="18" r="1.35" fill="#071124" />
+  <circle cx="45.5" cy="18" r="1.35" fill="#071124" />
+  <circle cx="49.5" cy="18" r="1.35" fill="#071124" />
+
+  <!-- Emerald code brackets < > -->
+  <polyline points="20.5,31.5 15,36 20.5,40.5" fill="none" stroke="#10b981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="43.5,31.5 49,36 43.5,40.5" fill="none" stroke="#10b981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Geometric midnight navy W -->
+  <polyline points="24,29.5 27.8,42.5 32,32.5 36.2,42.5 40,29.5" fill="none" stroke="#071124" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
