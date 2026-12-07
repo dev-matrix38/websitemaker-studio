@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebsiteMaker Studio | Modern Websites for Businesses, Shops, Coaching &amp; Hotels</title>
+  <meta name="description" content="Fast, mobile-friendly, and affordable websites for local businesses, shops, coaching institutes, hotels, and service providers across India." />
+  <link rel="preload" as="image" href="assets/img/hero-bg.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="home-page">
+
+  <!-- Glassy Floating Header (Smooth Scroll-Spy Navigation Across All 7 Sections) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <span class="brand-mark">W</span>
+        <span>
+          <span data-brand-name>WebsiteMaker Studio</span>
+          <span class="brand-sub">Pan-India Web Agency</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process &amp; FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+919570151834" class="btn btn-outline-light btn-sm">Call 9570151834</a>
+        <a href="#pricing" class="btn btn-dark-solid btn-sm">Get Quote</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HOME: Clean & Glassy Full-Bleed Hero (Scorpion Style + 7-Image Background Flow) -->
+  <section id="home" data-nav-section class="hero hero-glassy">
+    <div class="hero-bg-slideshow" id="heroBgSlideshow" aria-hidden="true"></div>
+    <div class="hero-bg-overlay" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="pill pill-dark" style="background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.25);color:#fff;backdrop-filter:blur(10px);">Grow Your Business • Go Digital</span>
+        <h1>
+          BUILD YOUR PRESENCE
+          <span class="hero-title-muted">Turn Local Searches Into Real Customers.</span>
+        </h1>
+        <p class="hero-lead">
+          Prachar Nahi To Vyapar Nahi — Clean, fast, mobile-friendly websites for local businesses, retail shops, coaching institutes, hotels, and clinics with dedicated local support.
+        </p>
+
+        <div class="hero-cta">
+          <a href="https://wa.me/919570151834?text=Namaste%20Sachin%20ji%2C%20mujhe%20website%20ke%20liye%20baat%20karni%20hai." target="_blank" rel="noopener" class="btn btn-sky-pill btn-lg">
+            Chat on WhatsApp
+          </a>
+          <a href="#portfolio" class="btn btn-glass-pill btn-lg">View Live Demos →</a>
+        </div>
+
+        <div class="hero-meta">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Sample Preview First</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Dedicated Direct Support</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Starting ₹4,999</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT: Bop Design Editorial Section + Founder & Values -->
+  <section id="about" data-nav-section class="bop-section">
+    <svg class="bop-pattern" viewBox="0 0 600 420" fill="none" aria-hidden="true">
+      <rect x="340" y="20" width="90" height="45" fill="#F1F5F9"/>
+      <circle cx="480" cy="60" r="36" fill="#F1F5F9"/>
+      <polygon points="280,140 340,140 310,90" fill="#F1F5F9"/>
+      <path d="M400 130 A55 55 0 0 1 510 130 L485 130 A30 30 0 0 0 425 130 Z" fill="#F1F5F9"/>
+      <rect x="460" y="200" width="110" height="36" fill="#F1F5F9"/>
+      <circle cx="370" cy="235" r="24" fill="#F1F5F9"/>
+      <polygon points="510,275 565,335 455,335" fill="#F1F5F9"/>
+      <rect x="290" y="290" width="80" height="80" rx="40" fill="#F1F5F9"/>
+    </svg>
+
+    <div class="container bop-inner">
+      <div class="bop-diamond"></div>
+      <div class="bop-kicker">Why Choose <span data-brand-name>WebsiteMaker Studio</span></div>
+      <h2 class="bop-title">Where business web design is simple, bold, and built to convert.</h2>
+      <div class="bop-gradient-bar"></div>
+
+      <div class="bop-copy-wrap">
+        <div>
+          <div class="light-card" style="background:#f8fafc;">
+            <h3 style="margin-bottom:6px;">Sachin Kumar</h3>
+            <p style="font-size:13.5px;color:#059669;font-weight:700;margin-bottom:10px;">Founder &amp; Lead Developer</p>
+            <p style="font-size:14px;margin-bottom:14px;">Serving businesses across India — delivering modern, high-speed websites with dedicated direct support and 100% domain ownership.</p>
+            <a href="#contact" class="btn btn-dark-solid btn-sm">Talk With Sachin →</a>
+          </div>
+        </div>
+        <div class="bop-copy">
+          <p>Some think local business websites have to look generic or cost a fortune. We don't. Every shop, coaching center, hotel, and growing company deserves a clean digital identity that earns instant trust when a client asks for your link.</p>
+          <p style="margin-bottom:0;">By combining modern UI design with direct support on WhatsApp and phone, we help you avoid heavy middleman app commissions and turn online searches into real customer inquiries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES: Dark Navy + Emerald Grid (TechLifters Style) -->
+  <section id="services" data-nav-section class="section section-dark">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="pill pill-dark">Industries &amp; Services</span>
+        <h2 style="color:#fff;">Built for Every Vertical</h2>
+        <p>Focused website solutions tailored to how customers search, browse, and contact businesses across India.</p>
+      </div>
+
+      <div class="grid-4" style="margin-bottom:32px;">
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h3>Shops &amp; Retail</h3>
+          <p>Digital product catalogs &amp; direct WhatsApp / UPI ordering 24/7.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3>Coaching &amp; Education</h3>
+          <p>Course lists, batch timings, toppers &amp; admission enquiry forms.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+          </div>
+          <h3>Hotels &amp; Banquets</h3>
+          <p>Room &amp; mandap galleries with zero-commission date inquiries.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Clinics &amp; Healthcare</h3>
+          <p>Patient-first clinic portals &amp; smart OPD token booking.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Hostels, PGs &amp; Realty</h3>
+          <p>Property showcases, amenities &amp; quick parent visit scheduling.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Tours &amp; Travel</h3>
+          <p>Trip itineraries, yatra packages &amp; instant WhatsApp booking.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <h3>Restaurants &amp; Cafes</h3>
+          <p>QR digital menus &amp; commission-free direct food orders.</p>
+        </div>
+
+        <div class="dark-card">
+          <div class="icon-badge-dark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <h3>Local SEO &amp; Support</h3>
+          <p>Google Business Profile alignment &amp; fast monthly updates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PORTFOLIO: White + Deep Purple Auto-Flowing Dual-Device Showcase & Grid -->
+  <section id="portfolio" data-nav-section class="portfolio-purple-section">
+    <div class="container">
+      <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;max-width:100%;">
+        <div style="max-width:680px;">
+          <h2 class="portfolio-purple-title">Web Design Portfolio: <span>Websites That Deliver Measurable Results</span></h2>
+          <p style="color:#334155;">Watch our real client &amp; industry websites flow across laptop and phone screens—including Shree Ram Hostel (PG), Manya Tour &amp; Travels, The Royal Dine, Banquet, and Clinics.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="#pricing" class="btn btn-purple">Request Proposal</a>
+          <a href="#contact" class="btn btn-indigo-pill">Book a Demo</a>
+        </div>
+      </div>
+
+      <!-- Auto-Flowing Tablet + Phone Showcase -->
+      <div class="showcase-wrap" id="deviceShowcase">
+        <div class="showcase-tabs" id="showcaseTabs"></div>
+
+        <div class="showcase-stage">
+          <div class="showcase-tablet">
+            <div class="tablet-viewport" id="tabletViewport"></div>
+          </div>
+
+          <div class="showcase-phone">
+            <div class="phone-notch"></div>
+            <div class="phone-viewport" id="phoneViewport"></div>
+          </div>
+        </div>
+
+        <div class="showcase-footer-bar">
+          <div>
+            <strong id="showcaseActiveTitle" style="color:#4c1d95;font-size:1.05rem;">Shree Ram Hostel (PG)</strong>
+            <div id="showcaseActiveSub" style="font-size:13.5px;color:#475569;">Ansal Golf Links, Greater Noida • Exact PG Website Layout</div>
+          </div>
+          <div class="showcase-arrows">
+            <a id="showcaseLiveBtn" href="#" target="_blank" rel="noopener" class="btn btn-purple btn-sm" style="display:none;">Live Site ↗</a>
+            <button type="button" class="arrow-btn" id="showcasePrev" aria-label="Previous project">←</button>
+            <button type="button" class="arrow-btn" id="showcaseNext" aria-label="Next project">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Project Grid -->
+      <div class="filter-bar" role="group" aria-label="Filter projects by category" style="margin-top:40px;">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="hospitality">Hotels &amp; Restaurants</button>
+        <button class="filter-btn" data-filter="property">PG, Hostel &amp; Real Estate</button>
+        <button class="filter-btn" data-filter="services">Healthcare &amp; Travel</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="mockup-card" data-category="property">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-hostel">
+                <span class="screen-pill">Hostel &amp; PG</span>
+                <div>
+                  <div class="screen-name">Shree Ram Hostel</div>
+                  <div class="screen-sub">Greater Noida</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-hostel">
+                <span class="screen-pill">PG</span>
+                <div style="font-weight:700;">Book Visit</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>Shree Ram Hostel (Boys &amp; Girls PG)</h3>
+            <p>Clean accommodation showcase with room configurations, food &amp; Wi-Fi amenities, safety features, and direct visit booking.</p>
+            <div class="mockup-actions">
+              <button type="button" class="btn btn-indigo-pill btn-sm" data-project="shree-ram-hostel">View Highlights</button>
+              <a href="#contact" class="btn btn-outline-light btn-sm">Request Similar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mockup-card" data-category="services">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-travel">
+                <span class="screen-pill">Tours &amp; Travel</span>
+                <div>
+                  <div class="screen-name">Manya Tour &amp; Travels</div>
+                  <div class="screen-sub">Uttarakhand &amp; Char Dham</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-travel">
+                <span class="screen-pill">Yatra</span>
+                <div style="font-weight:700;">Enquire</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>Manya Tour &amp; Travels</h3>
+            <p>Travel package portal covering Kainchi Dham &amp; Char Dham Yatra 2026 itineraries with quick WhatsApp booking buttons.</p>
+            <div class="mockup-actions">
+              <button type="button" class="btn btn-indigo-pill btn-sm" data-project="manya-travels">View Highlights</button>
+              <a href="#contact" class="btn btn-outline-light btn-sm">Request Similar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mockup-card" data-category="hospitality">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-dine">
+                <span class="screen-pill">Restaurant</span>
+                <div>
+                  <div class="screen-name">The Royal Dine</div>
+                  <div class="screen-sub">Connaught Place, New Delhi</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-dine">
+                <span class="screen-pill">Menu</span>
+                <div style="font-weight:700;">WA Order</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>The Royal Dine &amp; Luxury Lounge</h3>
+            <p>Interactive QR/digital menu and direct WhatsApp food ordering portal helping restaurants avoid 25–30% aggregator commissions.</p>
+            <div class="mockup-actions">
+              <a href="https://dev-matrix38.github.io/royal-dine-restaurant/" target="_blank" rel="noopener" class="btn btn-purple btn-sm">Live Site ↗</a>
+              <button type="button" class="btn btn-outline-light btn-sm" data-project="royal-dine">Highlights</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mockup-card" data-category="hospitality">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-rajwada">
+                <span class="screen-pill">Wedding Venue</span>
+                <div>
+                  <div class="screen-name">The Grand Rajwada</div>
+                  <div class="screen-sub">Mandap, Lawn &amp; AC Rooms</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-rajwada">
+                <span class="screen-pill">Dates</span>
+                <div style="font-weight:700;">Book Now</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>The Grand Rajwada Banquet</h3>
+            <p>Direct wedding &amp; banquet booking showcase allowing families to browse venue photos and check date availability on WhatsApp.</p>
+            <div class="mockup-actions">
+              <button type="button" class="btn btn-indigo-pill btn-sm" data-project="grand-rajwada">View Highlights</button>
+              <a href="#contact" class="btn btn-outline-light btn-sm">Request Similar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mockup-card" data-category="services">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-health">
+                <span class="screen-pill">Healthcare</span>
+                <div>
+                  <div class="screen-name">HealthQ</div>
+                  <div class="screen-sub">Doctor Token Booking</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-health">
+                <span class="screen-pill">Token</span>
+                <div style="font-weight:700;">Book Slot</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>HealthQ — Smart Clinic Token Portal</h3>
+            <p>Patient-friendly token booking interface letting patients reserve their doctor visit slot before leaving home.</p>
+            <div class="mockup-actions">
+              <button type="button" class="btn btn-indigo-pill btn-sm" data-project="healthq">View Highlights</button>
+              <a href="#contact" class="btn btn-outline-light btn-sm">Request Similar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mockup-card" data-category="property">
+          <div class="device-stage">
+            <div class="device-laptop">
+              <div class="device-screen theme-advisory">
+                <span class="screen-pill">Advisory</span>
+                <div>
+                  <div class="screen-name">Vansh Khari</div>
+                  <div class="screen-sub">Bespoke Real Estate</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen theme-advisory">
+                <span class="screen-pill">Estate</span>
+                <div style="font-weight:700;">Consult</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <h3>Vansh Khari Advisory</h3>
+            <p>Minimal, executive-grade real estate advisory website showcasing curated residential portfolios and private consultations.</p>
+            <div class="mockup-actions">
+              <button type="button" class="btn btn-indigo-pill btn-sm" data-project="vansh-khari">View Highlights</button>
+              <a href="#contact" class="btn btn-outline-light btn-sm">Request Similar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRICING: Light 3-Tier Cards + Dark Navy Interactive Cost Calculator -->
+  <section id="pricing" data-nav-section class="section section-light-soft">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="pill pill-light">Transparent Pricing</span>
+        <h2>Affordable Packages Built for Every Budget</h2>
+        <p>Clear upfront pricing with zero hidden charges. Choose a plan or calculate your exact custom estimate below.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:64px;">
+        <div class="pricing-card">
+          <h3>Starter Presence</h3>
+          <p style="font-size:14px;color:var(--ink-dark-muted);">Best for local shops, doctors, tutors, and freelancers starting online.</p>
+          <div class="price-amount">₹4,999</div>
+          <div class="price-note">One-time development • Delivery in 3–5 days</div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Up to 5 clean responsive pages</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Direct Call &amp; WhatsApp inquiry buttons</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Google Map location &amp; contact form</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>HTTPS SSL security setup</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 month free local support</li>
+          </ul>
+          <a href="https://wa.me/919570151834?text=Namaste%20Sachin%20ji%2C%20mujhe%20Starter%20Presence%20(%E2%82%B94%2C999)%20plan%20chahiye." target="_blank" rel="noopener" class="btn btn-outline-light">Choose Starter</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="popular-badge">Most Popular</span>
+          <h3>Business Growth</h3>
+          <p style="font-size:14px;color:var(--ink-dark-muted);">Best for coaching institutes, hotels, banquet halls, and growing brands.</p>
+          <div class="price-amount">₹9,999</div>
+          <div class="price-note">One-time development • Delivery in 5–7 days</div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Up to 10 modern custom pages</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Interactive gallery, courses, or menu layout</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Google Business Profile &amp; Local SEO setup</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Direct WhatsApp booking / admission flow</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 months priority local support</li>
+          </ul>
+          <a href="https://wa.me/919570151834?text=Namaste%20Sachin%20ji%2C%20mujhe%20Business%20Growth%20(%E2%82%B99%2C999)%20plan%20chahiye." target="_blank" rel="noopener" class="btn btn-primary">Choose Business Growth</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Shop &amp; Custom Portal</h3>
+          <p style="font-size:14px;color:var(--ink-dark-muted);">Best for e-commerce stores, multi-category catalogs, and custom web apps.</p>
+          <div class="price-amount">₹16,999</div>
+          <div class="price-note">Starting price • Delivery in 7–14 days</div>
+          <ul class="pricing-features">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Full product catalog &amp; category filters</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Shopping cart + WhatsApp or UPI checkout</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Admin panel / easy inventory updates</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Speed optimization &amp; Analytics setup</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>6 months technical support</li>
+          </ul>
+          <a href="https://wa.me/919570151834?text=Namaste%20Sachin%20ji%2C%20mujhe%20Shop%20%26%20Custom%20Portal%20plan%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank" rel="noopener" class="btn btn-outline-light">Choose Shop Portal</a>
+        </div>
+      </div>
+
+      <!-- Dark Interactive Cost Calculator -->
+      <div class="calc-box" id="costCalculator">
+        <div style="margin-bottom:24px;">
+          <span class="pill pill-dark" style="margin-bottom:10px;">Instant Estimate</span>
+          <h3 style="color:#fff;font-size:1.6rem;margin-bottom:4px;">Website Cost Calculator</h3>
+          <p style="color:var(--ink-light-muted);margin-bottom:0;">Select your website type, pages, and add-ons to send an instant quote to WhatsApp.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div>
+            <div class="calc-group">
+              <label>1. Choose Website Type</label>
+              <div class="calc-options">
+                <label class="calc-option selected">
+                  <span><input type="radio" name="siteType" value="4999" data-label="Starter Business Website" checked /> Business / Portfolio</span>
+                  <strong>₹4,999</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="radio" name="siteType" value="7999" data-label="Coaching / Institute Portal" /> Coaching / Institute</span>
+                  <strong>₹7,999</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="radio" name="siteType" value="8999" data-label="Hotel / Banquet Booking Site" /> Hotel / Banquet</span>
+                  <strong>₹8,999</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="radio" name="siteType" value="14999" data-label="Online Shop / E-Commerce" /> Shop / E-Commerce</span>
+                  <strong>₹14,999</strong>
+                </label>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label for="calcPages">2. Number of Pages</label>
+              <select id="calcPages" class="calc-select">
+                <option value="0">Up to 5 Pages (Included)</option>
+                <option value="2000">6 to 10 Pages (+₹2,000)</option>
+                <option value="4500">11 to 15 Pages (+₹4,500)</option>
+              </select>
+            </div>
+
+            <div class="calc-group" style="margin-bottom:0;">
+              <label>3. Optional Add-Ons</label>
+              <div class="calc-options">
+                <label class="calc-option">
+                  <span><input type="checkbox" name="addon" value="1500" data-label="Domain & 1-Yr Hosting Setup" /> Domain + Hosting Help</span>
+                  <strong>+₹1,500</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="checkbox" name="addon" value="1500" data-label="Google Business & Local SEO" /> Local SEO + GMB Setup</span>
+                  <strong>+₹1,500</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="checkbox" name="addon" value="2500" data-label="Payment Gateway / UPI" /> UPI / Razorpay Checkout</span>
+                  <strong>+₹2,500</strong>
+                </label>
+                <label class="calc-option">
+                  <span><input type="checkbox" name="addon" value="1000" data-label="Logo & Content Writing" /> Logo &amp; Copywriting</span>
+                  <strong>+₹1,000</strong>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-light-muted);">Estimated Investment</span>
+            <div class="calc-total" id="calcTotalPrice">₹4,999</div>
+            <p style="font-size:13px;color:var(--ink-light-muted);margin-bottom:16px;">Final pricing is confirmed on call based on your exact requirements.</p>
+            <div id="calcBreakdown" style="font-size:13.5px;color:#e2e8f0;display:flex;flex-direction:column;gap:8px;padding:14px 0;border-top:1px solid var(--border-dark);border-bottom:1px solid var(--border-dark);margin-bottom:18px;"></div>
+            <a id="calcWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="width:100%;">Send Quote on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROCESS & FAQ: Dark Navy 5-Step Process + Stats + Light FAQ Accordion -->
+  <section id="process" data-nav-section class="section section-dark">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="pill pill-dark">Simple Workflow</span>
+        <h2 style="color:#fff;">Our Proven 5-Step Process</h2>
+        <p>A clear, collaborative workflow from first call to final launch — and beyond.</p>
+      </div>
+
+      <div class="process-row">
+        <div class="process-step">
+          <div class="step-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <h3>1. Discovery</h3>
+          <p>We understand your business, services, and local customers on a quick call.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+          </div>
+          <h3>2. Sample Design</h3>
+          <p>Clean mobile-first preview crafted so you see how your brand looks.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>3. Development</h3>
+          <p>Fast, clean code with WhatsApp, Call, and Google Maps integrated.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>4. Testing</h3>
+          <p>Speed, mobile responsiveness, SSL security, and link checks.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-circle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>5. Launch &amp; Support</h3>
+          <p>Smooth go-live on your domain with ongoing local phone &amp; WA support.</p>
+        </div>
+      </div>
+
+      <div class="stats-strip" style="margin-bottom:64px;">
+        <div class="stat-item">
+          <strong>5–7 Days</strong>
+          <span>Typical Turnaround</span>
+        </div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Mobile Responsive</span>
+        </div>
+        <div class="stat-item">
+          <strong>₹4,999</strong>
+          <span>Starter Package</span>
+        </div>
+        <div class="stat-item">
+          <strong>Direct</strong>
+          <span>Local Phone &amp; WA Support</span>
+        </div>
+      </div>
+
+      <!-- Compact FAQ Accordion -->
+      <div style="max-width:860px;margin:0 auto;">
+        <div class="section-header centered" style="margin-bottom:30px;">
+          <h3 style="color:#fff;font-size:1.65rem;">Frequently Asked Questions</h3>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-question" type="button">
+              How many days does it take to launch my website?
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              A standard 5-page Starter Business website usually goes live within 3 to 5 days after receiving your basic details and photos. Larger multi-page or e-commerce sites take 7 to 14 days.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              Will my domain and website remain in my own ownership?
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              Yes, 100%. Unlike lock-in builders, your custom domain (.co.in / .in / .com) and complete website files stay under your ownership with full transparency.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              How do updates and support work after the website is live?
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              Whenever you want to change a phone number, add a new offer, or update pricing/batch timings, simply message or call us on +91 9570151834.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT: Lounge Lizard Coral-Red "Let's Talk." Split Section -->
+  <section id="contact" data-nav-section class="lets-talk-section">
+    <div class="container lets-talk-grid">
+      <div>
+        <h2 class="lets-talk-heading">Let's<br />Talk.</h2>
+        <p style="font-size:1.05rem;max-width:400px;margin-bottom:26px;">
+          Ready to give your business its own website? Send your details or reach Sachin Kumar directly on call or WhatsApp.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="tel:+919570151834" class="btn btn-coral-outline">Call +91 9570151834</a>
+          <a href="#home" class="btn btn-coral-white">↑ Back to Home</a>
+        </div>
+      </div>
+
+      <form data-whatsapp-form>
+        <div class="minimal-form-grid">
+          <div class="minimal-field" style="margin-bottom:0;">
+            <label for="homeName">Your Name *</label>
+            <input type="text" id="homeName" name="clientName" required placeholder="e.g., Rajesh Kumar" />
+          </div>
+          <div class="minimal-field" style="margin-bottom:0;">
+            <label for="homePhone">Phone / WhatsApp *</label>
+            <input type="tel" id="homePhone" name="clientPhone" required placeholder="e.g., 9876543210" />
+          </div>
+          <div class="minimal-field" style="margin-bottom:0;">
+            <label for="homeType">Business Category</label>
+            <select id="homeType" name="businessType">
+              <option value="Local Business / Service">Local Business / Service</option>
+              <option value="Retail Shop / E-Commerce">Retail Shop / E-Commerce</option>
+              <option value="Coaching Institute / School">Coaching Institute / School</option>
+              <option value="Hotel / Restaurant / Banquet">Hotel / Restaurant / Banquet</option>
+              <option value="Clinic / Hostel / Travel">Clinic / Hostel / Travel</option>
+            </select>
+          </div>
+          <div class="minimal-field" style="margin-bottom:0;">
+            <label for="homeCity">City</label>
+            <input type="text" id="homeCity" name="clientCity" placeholder="Enter your city" />
+          </div>
+        </div>
+
+        <div class="minimal-field">
+          <label for="homeNotes">What are your business goals? *</label>
+          <input type="text" id="homeNotes" name="projectNotes" placeholder="Tell us briefly what kind of website you need..." />
+        </div>
+
+        <button type="submit" class="btn btn-coral-white btn-lg">Send Inquiry on WhatsApp →</button>
+        <div data-form-status style="display:none;margin-top:14px;font-size:14px;color:#ffffff;"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span class="pill pill-light" id="modalCategory" style="margin-bottom:10px;">Category</span>
+      <h2 id="modalTitle" style="font-size:1.5rem;">Project Title</h2>
+      <p id="modalDesc"></p>
+      <h4 style="font-size:13px;text-transform:uppercase;color:#64748b;margin-bottom:10px;">Key Features Delivered</h4>
+      <ul id="modalHighlights" class="card-list" style="margin-top:0;padding-top:12px;"></ul>
+      <div style="display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;">
+        <a id="modalLiveLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Live Demo ↗</a>
+        <a href="https://wa.me/919570151834?text=Namaste%20Sachin%20ji%2C%20mujhe%20aapke%20portfolio%20jaisi%20website%20banwani%20hai." target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Want a Similar Site?</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand" style="margin-bottom:14px;">
+            <span class="brand-mark">W</span>
+            <span data-brand-name>WebsiteMaker Studio</span>
+          </a>
+          <p style="font-size:14.5px;max-width:300px;">
+            Clean, fast, and affordable websites for local businesses, shops, coaching institutes, hotels, and service providers.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#pricing">Pricing &amp; Plans</a></li>
+            <li><a href="#costCalculator">Cost Calculator</a></li>
+            <li><a href="#process">Our Process &amp; FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Contact</h4>
+          <ul>
+            <li><a href="tel:+919570151834">+91 9570151834</a></li>
+            <li><a href="https://wa.me/919570151834" target="_blank" rel="noopener">WhatsApp Support</a></li>
+            <li style="font-size:14px;">Serving Businesses Pan-India</li>
+            <li style="font-size:14px;">Founder: Sachin Kumar</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 <span data-brand-name>WebsiteMaker Studio</span>. Apni Online Pehchaan Banayein.</span>
+        <span>Mobile Friendly • Safe &amp; Secure • Local Support</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919570151834?text=Namaste%2C%20mujhe%20website%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
