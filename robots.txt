@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://websitemaker.co.in/sitemap.xml
